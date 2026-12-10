@@ -1,0 +1,6 @@
+[user]
+	name = Emir Rossi
+	email = emir-rossi25@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
